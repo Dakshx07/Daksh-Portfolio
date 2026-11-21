@@ -11,6 +11,7 @@ import FallingPetals from "@/components/hero/FallingPetals";
 import PullCordToggle from "@/components/ui/PullCordToggle";
 import AntiInspectProtection from "@/components/ui/AntiInspectProtection";
 import ProjectsSection from "@/components/projects/ProjectsSection";
+import ExtraProjectsSection from "@/components/sections/ExtraProjectsSection";
 import OpenSourceSection from "@/components/sections/OpenSourceSection";
 import GitHubContributionGraph from "@/components/activity/GitHubContributionGraph";
 import SignatureSection from "@/components/sections/SignatureSection";
@@ -55,7 +56,10 @@ export default function Home() {
       {/* Section 4: GitHub Contribution Heatmap Grid (Dakshx07) */}
       <GitHubContributionGraph username="Dakshx07" />
 
-      {/* Section 5: Open Source Contributions with Animated Progress Line & Emerald Blob */}
+      {/* Section 5: Extra Projects Showcase ("More from me") with GSAP Floating Previews */}
+      <ExtraProjectsSection />
+
+      {/* Section 6: Open Source Contributions with Animated Progress Line & Emerald Blob */}
       <OpenSourceSection />
 
       {/* Section 6: Handwritten Calligraphic Signature Animation */}
